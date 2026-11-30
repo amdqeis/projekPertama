@@ -1,1 +1,1 @@
-print("Hasil Kerjaan Qeis")
+print("Hasil Kerjaan Qeis Yang Kedua")
