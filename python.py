@@ -1,0 +1,1 @@
+print("Hasil Kerjaan Qeis")
